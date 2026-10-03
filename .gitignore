@@ -1,0 +1,26 @@
+# 入出力・処理中データ（講義録音や文字起こし結果は公開しない）
+src/
+work/
+out/
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# OS / エディタ
+.DS_Store
+.idea/
+.vscode/
+
+# Claude Code のローカル設定
+.claude/settings.local.json
+
+# 万一のための音声・秘密情報
+*.qta
+*.wav
+*.m4a
+*.mp3
+.env
